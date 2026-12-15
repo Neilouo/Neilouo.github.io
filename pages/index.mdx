@@ -1,5 +1,5 @@
 import React, { useEffect, useRef } from 'react'
-import { FiCommand, FiGlobe, FiBookOpen, FiArrowRight, FiGithub, FiLinkedin, FiMail, FiBriefcase, FiCpu, FiRss, FiFileText, FiAward } from 'react-icons/fi'
+import { FiCommand, FiGlobe, FiBookOpen, FiArrowRight, FiGithub, FiLinkedin, FiMail, FiBriefcase, FiCpu, FiFileText, FiAward } from 'react-icons/fi'
 import Link from 'next/link'
 import createGlobe from 'cobe'
 import { motion } from 'framer-motion'
@@ -307,13 +307,7 @@ export function QuickLinkCard ({ href, icon, title, desc }) {
     linkText={<T k={'read_all_posts'} />}
   />
   <LatestWriting limit={3} />
-  <div className="grid sm:grid-cols-3 gap-4 mt-8">
-    <QuickLinkCard
-      href="/ai-radar"
-      icon={<FiRss className="w-4 h-4" />}
-      title={<T k={'ai_radar'} />}
-      desc={<T k={'ai_radar_desc'} />}
-    />
+  <div className="grid sm:grid-cols-2 gap-4 mt-8">
     <QuickLinkCard
       href="/note"
       icon={<FiFileText className="w-4 h-4" />}

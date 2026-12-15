@@ -18,7 +18,6 @@ interface NavbarProps {
 
 const ROUTE_TO_KEY: Record<string, string> = {
   '': 'nav_index',
-  'ai-radar': 'nav_ai_radar',
   blog: 'nav_blog',
   note: 'nav_note',
   projects: 'nav_projects',

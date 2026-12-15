@@ -9,8 +9,7 @@
     "start": "next start",
     "fetch:external": "tsx scripts/external-posts-fetch.ts",
     "fetch:github": "tsx scripts/github-data-fetch.ts",
-    "fetch:data": "tsx scripts/external-posts-fetch.ts && tsx scripts/github-data-fetch.ts",
-    "ai-daily": "node scripts/ai-daily-fetch.mjs"
+    "fetch:data": "tsx scripts/external-posts-fetch.ts && tsx scripts/github-data-fetch.ts"
   },
   "repository": {
     "type": "git",
